@@ -215,6 +215,61 @@ a {
 
 .album {
     width: 25%;
+    padding-left: 1rem;
+}
+
+.now-playing {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.now-playing-img {
+    width: 56px;
+    height: 56px;
+    border-radius: 0.25rem;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.now-playing-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.now-playing-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.now-playing-artist {
+    font-size: 0.8rem;
+    margin: 0.2rem 0 0 0;
+    color: #b3b3b3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.now-playing-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.now-playing-icon {
+    font-size: 1.25rem;
+    color: #b3b3b3;
+    cursor: pointer;
+}
+
+.now-playing-icon:hover {
+    color: white;
 }
 
 .player {
@@ -223,6 +278,49 @@ a {
 
 .controls {
     width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding-right: 1rem;
+}
+
+.controls-icon {
+    font-size: 1rem;
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.controls-icon:hover {
+    opacity: 1;
+}
+
+.volume-control {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.volume-slider {
+    width: 100px;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.volume-slider::-webkit-slider-runnable-track {
+    background-color: white;
+    border-radius: 100px;
+    height: 0.2rem;
+}
+
+.volume-slider::-webkit-slider-thumb {
+    appearance: none;
+    height: 12px;
+    width: 12px;
+    background-color: white;
+    border-radius: 50%;
+    margin-top: -0.4rem;
 }
 
 .player-control {
